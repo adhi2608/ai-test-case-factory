@@ -1,0 +1,28 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #172033; background: #f4f6fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { width: min(1080px, calc(100% - 40px)); margin: auto; padding: 34px 0 28px; }
+.topbar { display: flex; align-items: center; gap: 14px; }
+.brand-mark { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; color: white; background: #4f46e5; font-weight: 800; }
+h1,h2,h3,p { margin-top: 0; }
+h1 { margin-bottom: 0; font-size: 19px; }
+.eyebrow { margin-bottom: 5px; color: #69738a; font-size: 10px; font-weight: 800; letter-spacing: .13em; }
+.status { margin-left: auto; padding: 8px 11px; border: 1px solid #dce1ed; border-radius: 99px; color: #59647a; font-size: 12px; }
+.intro { max-width: 680px; padding: 72px 0 30px; }
+.intro h2 { margin-bottom: 12px; font-size: clamp(30px,5vw,46px); letter-spacing: -.04em; line-height: 1.08; }
+.intro>p:last-child { color: #667085; line-height: 1.65; }
+.panel,.feature-grid article { border: 1px solid #e1e5ef; border-radius: 18px; background: white; }
+.panel { padding: 24px; box-shadow: 0 12px 35px #25345b0b; }
+label { display: block; margin-bottom: 12px; font-size: 14px; font-weight: 700; }
+textarea { display: block; width: 100%; resize: vertical; padding: 15px; border: 1px solid #dce1eb; border-radius: 12px; font: inherit; line-height: 1.5; }
+.panel-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 15px; color: #8991a3; font-size: 12px; }
+button { border: 0; border-radius: 10px; padding: 12px 16px; color: white; background: #4f46e5; font-size: 13px; font-weight: 700; }
+button:disabled { cursor: not-allowed; opacity: .45; }
+.hint { margin: 13px 0 0; color: #9299a9; font-size: 11px; }
+.feature-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 18px; }
+.feature-grid article { padding: 20px; }
+.feature-grid article>span { color: #7770ed; font-size: 11px; font-weight: 800; }
+.feature-grid h3 { margin: 16px 0 7px; font-size: 16px; }
+.feature-grid p { margin: 0; color: #737d91; font-size: 13px; line-height: 1.55; }
+footer { padding-top: 30px; color: #9299a9; text-align: center; font-size: 11px; }
+@media(max-width:650px) { .shell { width: calc(100% - 28px); } .intro { padding-top: 52px; } .feature-grid { grid-template-columns: 1fr; } .status { display: none; } .panel { padding: 17px; } .panel-footer { align-items: flex-start; flex-direction: column; } }
